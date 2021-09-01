@@ -38,7 +38,7 @@
     Ex: `alch -E >> <file>`
   - `-S`  
     Smart search mode. Implies `-s`, you do not need to include it. Only prints ingredients that have multiple matches from the given search strings.  
-    Requires at least 2 parameters.
+    ***Requires at least 2 search parameters.***
 
 # Commandline Options  
   - `--help`  
