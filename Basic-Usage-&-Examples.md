@@ -1,5 +1,5 @@
 # Basic Usage
-<not added yet>
+\<not added yet\>
 
 # Examples
 - To list all ingredients and their effects, use:  
