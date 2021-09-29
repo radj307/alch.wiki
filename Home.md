@@ -32,7 +32,7 @@
     Reverse order. Prints output in reverse-alphabetical order.
   - `-C`  
     Receive an ingredient list from STDIN. Implies `-b`, you do not need to include it.  
-    Ex: `cat <file> | alch -c`
+    Ex: `cat <file> | alch -C`
   - `-E`  
     Export modifier. Prints output in the file format used by the registry, which can be read in again using `-C`.  
     Ex: `alch -E >> <file>`
