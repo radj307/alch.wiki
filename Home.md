@@ -31,7 +31,7 @@
   - `-R`  
     Reverse order. Prints output in reverse-alphabetical order.
   - `-i`  
-    Receive an ingredient list from STDIN. Implies `-b`, you do not need to include it.  
+    Receive an ingredient list from STDIN and attempt to build a potion with it. Implies `-b`, you do not need to include it.  
     Ex: `cat <file> | alch -i`
   - `-E`  
     Export modifier. Prints output in the file format used by the registry, which can be read in again using `-C`.  
