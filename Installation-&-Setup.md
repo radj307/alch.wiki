@@ -22,7 +22,7 @@ Extract the archive to a location of your choice.
   The directory to place the generated `.ingredients` file.
 - _(Optional)_ Arguments:  
   `--no-pause`
-2. Place the generated `alch.ingredients` file next to the executable.
+2. Place the generated `alch.ingredients` file next to the executable. You're now ready to use the program.
 
 ## Manual
 For instructions on using alch-registry-generator manually without a mod manager, see the wiki [here](https://github.com/radj307/alch-registry-generator/wiki#manual)
