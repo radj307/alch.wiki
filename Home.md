@@ -9,51 +9,26 @@
     - Some options "capture" the parameter after it, even if there is a space.
     - Alternatively, you can append an equals sign `=` to specify a value.
 
-# Commandline Flags
-  - `-h`  
-    Shows the help display.
-  - `-l`  
-    Lists all ingredients parsed from the registry file.
-  - `-a`  
-    Displays all information.
-  - `-s`  
-    Search mode. Any parameters not captured will be treated as strings to search for. Accepts both ingredient names & effect names.
-  - `-e`  
-    Exact modifier. Will only show results that match the given search string, but is not case sensitive.
-  - `-q`  
-    Quiet modifier. Only prints what you searched for, does not show all effects for ingredients.
-  - `-v`  
-    Verbose modifier. Shows effect keywords.
-  - `-b`  
-    Build mode. Any parameters not captured will be treated as ingredient names to combine into a potion.
-  - `-c`  
-    Enable usage of additional colors when outputting to the terminal.
-  - `-R`  
-    Reverse order. Prints output in reverse-alphabetical order.
-  - `-i`  
-    Receive an ingredient list from STDIN and attempt to build a potion with it. Implies `-b`, you do not need to include it.  
-    Ex: `cat <file> | alch -i`
-  - `-E`  
-    Export modifier. Prints output in the file format used by the registry, which can be read in again using `-C`.  
-    Ex: `alch -E >> <file>`
-  - `-S`  
-    Smart search mode. Implies `-s`, you do not need to include it. Only prints ingredients that have multiple matches from the given search strings.  
-    ***Requires at least 2 search parameters.***
-
-# Commandline Options  
-  - `--help`  
-    Same as `-h`, shows the help display.
-  - `--load` `<filename>`  
-    Overrides the default registry file name.
-  - `--validate`  
-    Prints debug information about which files are being loaded, whether they are valid, and where they are located.
-  - `--color` `<color-string>`  
-    Changes the color of the ingredient name text. Currently only accepts color names via a string, ex. `red`, `blue`, `yellow`
-  - `--precision` `<unsigned int>`  
-    Changes the decimal precision when outputting float values.
-  - `--ini` `<setting>:<value>`  
-    Change a value in the INI, 
-  - `--ini-reset`  
-    Generates a new INI file with default values.
-  - `--ini-load` `<filename>`  
-    Override the default INI filename and load a different one instead.
+# Commandline Options
+| Option(s)      | Type | Description |
+| -------------- | ---- | ----------- |
+| `-h` `--help`  | Mode | Prints the usage guide & built-in documentation, then exits. |
+| `--validate`   | Mode | Prints the locations of the various required files & whether they exist or not, then exit. |
+| `-l`           | Mode | Lists all ingredients in the `.ingredients` registry. |
+| `-s`           | Mode | Searches for additional parameters one at a time, and prints all matches. |
+| `-S`           | Mode | Smart-search mode, similar to search mode, but each parameter is applied as a filter to the results before printing them. Requires at least 2 inputs. |
+| `-b`           | Mode | Show the resulting potion when combining up to 4 ingredients, defined by _(up to 4)_ additional ingredient names. |
+| `-i`           | Mode | Build-from-file mode. Accepts a list of up to 4 ingredients piped to STDIN & shows the result of combining them. See the `-E` option for creating these files. |
+| `-E`           | Modifier | Change the format of all output to use the registry format. This can be combined with pipe operators and the `-i` option. |
+| `-a`           | Modifier | Shows all information. |
+| `-e`           | Modifier | Only allows whole-word matches. |
+| `-q`           | Modifier | Hides effects that weren't directly searched for. |
+| `-v`           | Modifier | Verbose output. Shows keywords when printing effects. |
+| `-R`           | Modifier | Reverse output. Prints all output in the reverse order it would normally use. |
+| `-c`           | Option | Disables colorization of effect names based on keywords. |
+| `--load-registry <path>` | Option | Override the default registry filepath. |
+| `--load-ini <path>` | Option | Override the default INI filepath. |
+| `--load-gameconfig <path>` | Option | Override the default gameconfig filepath. |
+| `--reset-gameconfig` | Option | Creates the gameconfig file if it doesn't exist, otherwise resets it to default. |
+| `--get [setting]` | Option | Get the value of [setting] in the gameconfig file, if it exists. If no setting name is provided, all settings are shown. |
+| `--set <<setting>:<value>>` | Option | Set the value of <setting> in the gameconfig file. |
