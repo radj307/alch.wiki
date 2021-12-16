@@ -1,16 +1,20 @@
 # Commandline Syntax
-  There are 2 types of commandline option recognized by the utility:
-  - Flags
-    - Single-dash prefix `-`
-    - Cannot capture other parameters.
-    - Each character is parsed individually, ex. `-svq` will designate the `s`, `v`, and `q` flags.
-  - Options
-    - Double-dash prefix `--`
-    - Some options "capture" the parameter after it, even if there is a space.
-    - Alternatively, you can append an equals sign `=` to specify a value.
+  Each argument is assigned a type depending on its prefix.
+  | Prefix | Type      | Description |
+  | ------ | --------- | ----------- |
+  | `--`   | Option    | These are parsed as full words, and can capture additional arguments. Ex: `--help` |
+  | `-`    | Flag      | These are parsed as individual characters, and can be chained together using a single prefix. Ex: `-svq` = `-s`, `-v`, `-q`. Only the last flag in a chain can capture additional arguments. |
+  |        | Parameter | Any argument that is not one of the above. Also includes negative numbers. |
+  
+  Example: `alch -sq root`  
+  Expands: `alch -s -q root`  
+  This will print a list of all ingredients with "root" in their name.   
+Since the `-q` modifier was specified, all effects that don't have "root" in their name are hidden.
 
-# Commandline Options
-| Option(s)      | Type | Description |
+# Commandline Arguments
+An option name followed by `[...]` means it accepts an optional capture parameter.  
+An option name followed by `<...>` means it requires an additional capture parameter.  
+| Argument(s)    | Type | Description |
 | -------------- | ---- | ----------- |
 | `-h` `--help`  | Mode | Prints the usage guide & built-in documentation, then exits. |
 | `--validate`   | Mode | Prints the locations of the various required files & whether they exist or not, then exit. |
