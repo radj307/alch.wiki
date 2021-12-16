@@ -20,8 +20,9 @@ Extract the archive to a location of your choice.
   The path to `alch-registry-generator.exe`  
 - Working Directory / Start In:  
   The directory to place the generated `.ingredients` file.
-2. Run the executable through your mod manager, it will place `alch.ingredients` in the directory specified in Working Directory / Start In.  
-   Place the generated registry file next to the executable, it will automatically detect & use it next time you run `alch.exe`
+- _(Optional)_ Arguments:  
+  `--no-pause`
+2. Place the generated `alch.ingredients` file next to the executable.
 
 ## Manual
 For instructions on using alch-registry-generator manually without a mod manager, see the wiki [here](https://github.com/radj307/alch-registry-generator/wiki#manual)
