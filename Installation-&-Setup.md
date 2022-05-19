@@ -16,7 +16,7 @@ Extract the archive to a location of your choice.
 
 ## With a Mod Manager
 1. Add `alch-registry-generator.exe` as a custom/external executable with the following settings:
-- Binary:   
+- Target / Binary:   
   The path to `alch-registry-generator.exe`  
 - Working Directory / Start In:  
   The directory to place the generated `.ingredients` file.
