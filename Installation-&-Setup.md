@@ -9,20 +9,22 @@ _I don't recommend using PowerShell cmdlets like `setx` unless you know what you
 3. Keep clicking __OK__ until the environment variables window is closed.
 
 # Setup
-To use the utility, you'll need a `.ingredients` registry file, which contains all of the ingredients in your load order & their effects.  
+In order for `alch` to actually *do* anything, it needs to know about ingredients & their effects, which it receives from a file called the "ingredients registry". You can automatically generate this file from your current load order by running the **registry-generator** utility. This allows `alch` to work with any load order & support **all modded ingredients**.
 
-First, download the latest release of the registry generator from [here](https://github.com/radj307/alch-registry-generator/releases).  
-Extract the archive to a location of your choice.
+First, download the latest release of the registry generator from [here](https://github.com/radj307/alch-registry-generator/releases/latest) & place the executable in a location of your choice, then follow the directions from one of the sections below.
+
 
 ## With a Mod Manager
-1. Add `alch-registry-generator.exe` as a custom/external executable with the following settings:
+1. In your mod manager, add `alch-registry-generator.exe` as a ***custom/external executable*** with the following settings:
 - Target / Binary:   
   The path to `alch-registry-generator.exe`  
 - Working Directory / Start In:  
   The directory to place the generated `.ingredients` file.
 - _(Optional)_ Arguments:  
   `--no-pause`
-2. Place the generated `alch.ingredients` file next to the executable. You're now ready to use the program.
+2. Place the generated `alch.ingredients` file next to the executable. 
+
+You're now ready to use the program.
 
 ## Manual
 For instructions on using alch-registry-generator manually without a mod manager, see the wiki [here](https://github.com/radj307/alch-registry-generator/wiki#manual)
